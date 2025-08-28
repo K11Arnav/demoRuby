@@ -1,0 +1,14 @@
+from django import forms
+from django.contrib.auth.forms import UserCreationForm
+from .models import CustomUser, DataUpload
+
+class CustomUserCreationForm(UserCreationForm):
+    class Meta:
+        model = CustomUser
+        fields = ['username', 'email', 'role', 'organization', 'password1', 'password2']
+
+
+class DataUploadForm(forms.ModelForm):
+    class Meta:
+        model = DataUpload
+        fields = ['file']

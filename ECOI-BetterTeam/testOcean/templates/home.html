@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}Home - CMLRE Data Platform{% endblock %}
+{% block content %}
+<div class="text-center py-5">
+  <h1 class="display-5 mb-3">CMLRE Oceanographic Data Platform</h1>
+  <p class="lead text-muted">Upload, process, and analyze oceanographic datasets seamlessly.</p>
+  <a href="{% url 'upload_csv' %}" class="btn btn-primary btn-lg mt-3">Upload CSV</a>
+</div>
+{% endblock %}
